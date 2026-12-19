@@ -1,0 +1,19 @@
+{
+  "name": "yt-channel-analyzer",
+  "version": "0.1.0",
+  "description": "Analyze YouTube channels - content, engagement, and growth patterns",
+  "author": {
+    "name": "Moksh"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Moksh/yt-channel-analyzer",
+  "tags": ["youtube", "analytics", "channel", "analysis"],
+  "commands": ["yt-analyze"],
+  "config": {
+    "youtubeApiKey": {
+      "type": "string",
+      "description": "YouTube Data API v3 key (optional, for higher quota and more reliable data)",
+      "secret": true
+    }
+  }
+}
