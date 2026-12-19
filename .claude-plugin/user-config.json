@@ -1,0 +1,7 @@
+{
+  "youtubeApiKey": {
+    "type": "string",
+    "description": "YouTube Data API v3 key (optional, for higher quota and more reliable data)",
+    "secret": true
+  }
+}
