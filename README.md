@@ -1,6 +1,8 @@
 # YouTube Channel Analyzer
 
-A Claude Code plugin that analyzes YouTube channels to provide insights on content, engagement, and growth patterns.
+A **Claude Code desktop app** plugin that analyzes YouTube channels to provide insights on content, engagement, and growth patterns.
+
+> **Note:** This plugin only works in the [Claude Code desktop app](https://claude.com/download), not in the web browser (claude.ai) or mobile app.
 
 ## Features
 
@@ -16,7 +18,7 @@ A Claude Code plugin that analyzes YouTube channels to provide insights on conte
 
 ### Via Plugin Directory (Recommended)
 ```bash
-/plugin install yt-channel-analyzer --marketplace <owner>/yt-channel-analyzer
+/plugin install yt-channel-analyzer --marketplace mokshpatel555-create/yt-channel-analyzer
 ```
 
 ### Local Development

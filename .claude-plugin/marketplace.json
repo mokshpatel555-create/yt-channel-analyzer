@@ -6,7 +6,7 @@
     "name": "Moksh"
   },
   "license": "MIT",
-  "repository": "https://github.com/Moksh/yt-channel-analyzer",
+  "repository": "https://github.com/mokshpatel555-create/yt-channel-analyzer",
   "tags": ["youtube", "analytics", "channel", "analysis"],
   "commands": ["yt-analyze"],
   "config": {
